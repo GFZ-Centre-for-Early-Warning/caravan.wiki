@@ -1,0 +1,1 @@
+The CARAVAN platform has been designed to provide decision makers and civil protection authorities with a tool that allows a prompt estimation of the impact of an earthquake. The platform can be used to understand the extent and the amount of loss related to the occurrence of a damaging event, in a simple and intuitive way.
